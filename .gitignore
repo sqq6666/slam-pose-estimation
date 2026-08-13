@@ -1,0 +1,43 @@
+﻿# IDE / editor
+.vs/
+.idea/
+.vscode/
+*.user
+
+# Build outputs
+Debug/
+Release/
+x64/
+build/
+cmake-build-*/
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
+
+# Python
+__pycache__/
+venv/
+
+# Archives / datasets
+*.zip
+*.rar
+datasets/
+
+# Vocabulary / weights (download separately; GitHub 100MB limit)
+Vocabulary/*.tar.gz
+Vocabulary/*.txt.tar.gz
+ORBvoc.bin
+*.weights
+*.onnx
+*.pt
+
+# Compiled ROS/example binaries (no extension)
+Examples/ROS/**/stereo_euroc
+Examples/ROS/**/stereo_kitti
+Examples/ROS/ORB_SLAM2/Mono
+Examples/ROS/ORB_SLAM2/MonoAR
+Examples/ROS/ORB_SLAM2/RGBD
+Examples/ROS/ORB_SLAM2/Stereo
+bin/rgbd_tum
